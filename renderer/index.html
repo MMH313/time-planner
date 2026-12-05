@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>برنامه‌ریز زمان</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">⏱</span>
+      <h1>برنامه‌ریز زمان</h1>
+    </div>
+    <nav class="view-switch">
+      <button id="view-day" class="switch-btn active" type="button">روز</button>
+      <button id="view-week" class="switch-btn" type="button">هفته</button>
+    </nav>
+    <div class="nav-date">
+      <button id="prev" class="nav-btn" type="button" title="قبلی">‹</button>
+      <div class="date-label">
+        <div id="date-title" class="date-title"></div>
+        <button id="today-btn" class="today-btn" type="button">امروز</button>
+      </div>
+      <button id="next" class="nav-btn" type="button" title="بعدی">›</button>
+    </div>
+    <div class="actions">
+      <button id="open-activities" class="tool-btn" type="button">فعالیت‌ها</button>
+      <button id="open-templates" class="tool-btn" type="button">قالب‌ها</button>
+      <button id="open-stats" class="tool-btn" type="button">آمار</button>
+    </div>
+  </header>
+
+  <main id="main" class="main"></main>
+
+  <div id="picker" class="picker hidden"></div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="nav-btn" type="button">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

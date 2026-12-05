@@ -1,0 +1,23 @@
+{
+  "name": "time-planner",
+  "productName": "برنامه‌ریز زمان",
+  "version": "1.0.0",
+  "description": "برنامه‌ریز روزانه با بلوک‌های ۱۵ دقیقه‌ای",
+  "main": "main.js",
+  "author": "Time Planner",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "ir.timeplanner.app",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
